@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rahmalia Agista Putri – Portofolio</title>
+<meta name="description" content="Portofolio Rahmalia Agista Putri, mahasiswi S1 Teknik Informatika Universitas Negeri Malang (IPK 3.84/4.00): UI/UX, frontend web, analisis data, serta pemrograman Python, C++, PHP, dan JavaScript.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#EEF1F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10142B" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#EEF1F8;
+--surface:#fff;
+--ink:#1A2040;
+--mute:#5A6285;
+--line:#D5DAEA;
+--pri:#3446D8;
+--pri-ink:#fff;
+--acc:#FFB547;
+--acc-ink:#3a2600;
+--shadow:0 22px 55px -30px rgba(26,32,64,.5);
+}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]){
+--bg:#10142B;
+--surface:#1A2040;
+--ink:#EEF1FB;
+--mute:#9AA3C7;
+--line:#2E3764;
+--pri:#8E9CFF;
+--pri-ink:#10142B;
+--acc:#FFB547;
+--acc-ink:#3a2600;
+--shadow:0 24px 60px -30px rgba(0,0,0,.75);
+}
+}
+:root[data-theme="dark"]{
+--bg:#10142B;
+--surface:#1A2040;
+--ink:#EEF1FB;
+--mute:#9AA3C7;
+--line:#2E3764;
+--pri:#8E9CFF;
+--pri-ink:#10142B;
+--acc:#FFB547;
+--acc-ink:#3a2600;
+--shadow:0 24px 60px -30px rgba(0,0,0,.75);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(4.6rem + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+body{
+margin:0;
+padding-bottom:env(safe-area-inset-bottom,0px);
+background:var(--bg);
+color:var(--ink);
+font:400 1rem/1.65 Figtree,system-ui,-apple-system,sans-serif;
+text-rendering:optimizeLegibility;
+}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:var(--pri);text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 clamp(1rem,4vw,1.5rem)}
+
+.skip{position:absolute;left:-9999px;top:env(safe-area-inset-top,0px);z-index:100;padding:.65rem 1rem;border-radius:0 0 10px 0;background:var(--pri);color:var(--pri-ink);font-weight:600;text-decoration:none}
+.skip:focus{left:0}
+
+.topbar{
+position:sticky;top:0;z-index:50;
+padding-top:env(safe-area-inset-top,0px);
+background:color-mix(in srgb,var(--bg) 88%,transparent);
+border-bottom:1px solid var(--line);
+-webkit-backdrop-filter:blur(10px) saturate(140%);
+backdrop-filter:blur(10px) saturate(140%);
+}
+.topbar-in{display:flex;align-items:center;gap:1.5rem;min-height:58px;padding-top:.4rem;padding-bottom:.4rem}
+.brand{display:flex;align-items:center;gap:.6rem;flex:none;color:var(--ink);font-size:.92rem;font-weight:600;text-decoration:none;white-space:nowrap}
+.brand>span:first-child{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--pri);color:var(--pri-ink);font-family:'Bricolage Grotesque',sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.03em}
+nav{display:flex;gap:.15rem;margin-left:auto;overflow-x:auto;padding:.15rem 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:.4rem .62rem;border-radius:8px;color:var(--mute);font-size:.9rem;font-weight:500;text-decoration:none;white-space:nowrap}
+nav a:hover{color:var(--ink);background:color-mix(in srgb,var(--pri) 9%,transparent)}
+
+.hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(2rem,5vw,4rem);align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(3rem,7vw,5rem)}
+.hero-photo{min-width:0}
+.portrait{width:100%;max-width:420px;margin:0;overflow:hidden;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:var(--shadow)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:center 30%}
+.hero-copy{min-width:0}
+.eyebrow{display:flex;align-items:center;gap:.55rem;margin:0 0 1rem;color:var(--pri);font-size:.72rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase}
+.eyebrow::before{content:"";width:1.4rem;height:2px;border-radius:2px;background:var(--pri)}
+.hero h1{max-width:11ch;font-size:clamp(2.7rem,7vw,5.1rem);font-weight:800;letter-spacing:-.035em}
+.hero .lead{max-width:43rem;margin:1.15rem 0 1.6rem;color:var(--mute);font-size:clamp(1.02rem,1.6vw,1.16rem)}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.72rem 1.2rem;border-radius:10px;background:var(--pri);color:var(--pri-ink);font-weight:600;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s}
+.btn:hover{background:color-mix(in srgb,var(--pri) 86%,var(--ink))}
+.btn.alt{border:1.5px solid var(--line);background:transparent;color:var(--ink)}
+.btn.alt:hover{border-color:color-mix(in srgb,var(--pri) 45%,var(--line));background:color-mix(in srgb,var(--pri) 7%,transparent);color:var(--ink)}
+
+.contactline{display:flex;flex-wrap:wrap;gap:.3rem .8rem;list-style:none;margin:1.35rem 0 0;padding:0;font-size:.88rem}
+.contactline li{display:flex;align-items:center;gap:.8rem}
+.contactline li+li::before{content:"";flex:none;width:3px;height:3px;border-radius:50%;background:var(--mute);opacity:.5}
+.contactline a{color:var(--mute);text-decoration:none}
+.contactline a:hover{color:var(--pri);text-decoration:underline}
+
+section{padding:clamp(2.75rem,6vw,4.5rem) 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.7rem,4vw,2.35rem);letter-spacing:-.02em;margin-bottom:1.55rem}
+
+.about{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.prose p{max-width:62ch;margin:0 0 1rem;font-size:1.02rem}
+.prose p:last-child{margin-bottom:0}
+.facts{display:grid;gap:.9rem;margin:0}
+.facts div{padding-left:.9rem;border-left:3px solid color-mix(in srgb,var(--pri) 35%,transparent)}
+.facts dt{color:var(--mute);font-size:.7rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.facts dd{margin:.15rem 0 0;font-size:.94rem;line-height:1.5}
+
+.edu{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:1.15rem;align-items:start}
+.edu-card{padding:1.5rem}
+.edu-card h3{font-size:1.28rem;margin-bottom:.15rem}
+.edu-card>p{max-width:62ch;margin:0 0 .6rem;color:var(--mute);font-size:.94rem}
+.edu-card>p:last-child{margin-bottom:0}
+.edu-card strong{color:var(--ink)}
+.org{margin:.15rem 0 .7rem;color:var(--pri);font-size:.92rem;font-weight:600;line-height:1.4}
+.sem-wrap{margin-top:1.15rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.sem-wrap h4{margin:0 0 .6rem;color:var(--mute);font-size:.68rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+.sem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin:0;padding:0;list-style:none}
+.sem li{padding:.45rem .55rem;border:1px solid var(--line);border-radius:8px;background:color-mix(in srgb,var(--pri) 6%,transparent)}
+.sem span{display:block;color:var(--mute);font-size:.62rem;line-height:1.3}
+.sem b{display:block;margin-top:.1rem;font-family:'Bricolage Grotesque',sans-serif;font-size:.98rem}
+.sem .high{border-color:color-mix(in srgb,var(--acc) 65%,var(--line));background:color-mix(in srgb,var(--acc) 20%,transparent)}
+
+.tl{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid color-mix(in srgb,var(--pri) 30%,var(--line))}
+.tl>li{position:relative;margin-bottom:2.2rem}
+.tl>li:last-child{margin-bottom:0}
+.tl>li::before{content:"";position:absolute;left:-2.06rem;top:.42rem;width:11px;height:11px;border:2px solid var(--bg);border-radius:50%;background:var(--acc)}
+.tl time{display:inline-block;margin-bottom:.12rem;color:var(--mute);font-size:.82rem;font-weight:500}
+.tl h3{font-size:1.2rem;margin:.1rem 0 .15rem}
+.tl .org{margin:.1rem 0 .6rem}
+.tl ul{max-width:72ch;margin:0;padding-left:1.15rem}
+.tl ul li{margin:0 0 .3rem}
+.tl ul ul{margin:.35rem 0 .2rem;padding-left:1.1rem;list-style:disc}
+.tl ul ul li::marker{color:var(--pri)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.1rem}
+.card{display:flex;flex-direction:column;padding:1.35rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.card h3{font-size:1.14rem;line-height:1.25;margin-bottom:.5rem}
+.card p{max-width:68ch;margin:0 0 .9rem;color:var(--mute);font-size:.92rem;line-height:1.6}
+.card .tags{margin-top:auto}
+.card.big{grid-column:1/-1;padding:1.6rem;border-left:6px solid var(--pri)}
+.card.big h3{max-width:38ch;font-size:clamp(1.25rem,2.4vw,1.55rem)}
+.card.big .meta{color:var(--pri)}
+.meta{margin:0 0 .45rem;color:var(--mute);font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:.1rem 0 0;list-style:none}
+.tags li{padding:.2rem .62rem;border-radius:99px;background:color-mix(in srgb,var(--pri) 13%,transparent);font-size:.78rem;font-weight:500;line-height:1.5}
+
+.achievements{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.medal{display:flex;flex-direction:row;align-items:flex-start;gap:1rem}
+.badge{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:var(--acc);color:var(--acc-ink);font-family:'Bricolage Grotesque',sans-serif;font-size:.82rem;font-weight:700;letter-spacing:.02em}
+.medal.br .badge{background:#C98A5B;color:#2B1707}
+.medal h3{margin:0 0 .2rem;font-size:1.08rem}
+.medal .meta{margin-bottom:.45rem}
+.medal p{margin:0;color:var(--mute);font-size:.9rem}
+.medal p.meta{color:var(--mute);font-size:.66rem}
+
+.skills{margin:1.35rem 0 0}
+.skills>div{display:grid;grid-template-columns:minmax(190px,.35fr) minmax(0,1fr);gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.skills dt{font-size:.92rem;font-weight:600;line-height:1.45}
+.skills dd{margin:0}
+.skills .tags{padding-top:0}
+
+footer{padding:clamp(3rem,7vw,4.5rem) 0 3.5rem;border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--pri) 6%,transparent))}
+footer h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.02em;margin-bottom:.7rem}
+.footer-lead{max-width:54ch;margin:0 0 1.5rem;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:.7rem}
+.copyright{margin:2rem 0 0;color:var(--mute);font-size:.78rem}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+.portrait{max-width:340px;margin-inline:auto}
+.about{grid-template-columns:1fr}
+.edu{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+.skills>div{grid-template-columns:1fr;gap:.35rem}
+}
+@media(max-width:640px){
+.brand-name{display:none}
+.topbar-in{gap:1rem}
+nav{margin-left:0;flex:1}
+.hero h1{max-width:none}
+.contactline li+li{padding-left:0;border-left:0}
+.contactline li+li::before{display:none}
+.contactline{gap:.25rem .9rem}
+}
+@media(max-width:520px){
+.sem{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card.big{padding:1.3rem}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+}
+@media print{
+.topbar,.skip,.btns,.contactline{display:none!important}
+body{padding:0;background:#fff;color:#000}
+section{padding:1.1rem 0;break-inside:avoid}
+.card{box-shadow:none}
+a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="brand" href="#konten" aria-label="Rahmalia Agista Putri – kembali ke atas"><span aria-hidden="true">RAP</span><span class="brand-name">Rahmalia Agista Putri</span></a>
+<nav aria-label="Navigasi utama">
+<a href="#tentang">Tentang</a>
+<a href="#pendidikan">Pendidikan</a>
+<a href="#pengalaman">Pengalaman</a>
+<a href="#proyek">Proyek</a>
+<a href="#organisasi">Organisasi</a>
+<a href="#prestasi">Prestasi</a>
+<a href="#kontak">Kontak</a>
+</nav>
+</div>
+</header>
+
+<main id="konten">
+<div class="wrap">
+<header class="hero">
+<div class="hero-photo">
+<figure class="portrait">
+<img src="foto-rahmalia.jpg" alt="Foto Rahmalia Agista Putri" width="800" height="1200" fetchpriority="high" decoding="async">
+</figure>
+</div>
+<div class="hero-copy">
+<p class="eyebrow">Mahasiswi S1 Teknik Informatika · Universitas Negeri Malang</p>
+<h1>Rahmalia Agista Putri</h1>
+<p class="lead">Mahasiswi S1 Teknik Informatika Universitas Negeri Malang (IPK 3.84/4.00) yang berfokus pada desain UI/UX, pengembangan frontend, dan analisis data, dengan kemampuan pemrograman Python, C++, PHP, dan JavaScript. Berpengalaman mengembangkan website UMKM hingga memperoleh Hak Kekayaan Intelektual (HKI), serta magang di PT INKA (Persero).</p>
+<div class="btns">
+<a class="btn" href="#proyek">Lihat proyek</a>
+<a class="btn alt" href="CV_Rahmalia%20Agista%20Putri%20(1).pdf" download>Unduh CV</a>
+<a class="btn alt" href="#kontak">Hubungi saya</a>
+</div>
+<ul class="contactline">
+<li><a href="tel:+6282335932582">+62 823-3593-2582</a></li>
+<li><a href="mailto:agista2005@gmail.com">agista2005@gmail.com</a></li>
+<li><a href="https://linkedin.com/in/rahmallia-agista-putri">LinkedIn</a></li>
+<li><a href="https://instagram.com/agiiistta">@agiiistta</a></li>
+</ul>
+</div>
+</header>
+</div>
+
+<section id="tentang" aria-labelledby="tentang-h"><div class="wrap">
+<h2 id="tentang-h">Tentang saya</h2>
+<div class="about">
+<div class="prose">
+<p>Saya mahasiswi S1 Teknik Informatika Universitas Negeri Malang (IPK 3.84/4.00) dengan pengalaman di bidang desain UI/UX, pengembangan frontend website, pengelolaan media sosial, dan administrasi organisasi. Berpengalaman merancang antarmuka serta mengembangkan website UMKM yang telah memperoleh Hak Kekayaan Intelektual (HKI), menjabat sebagai Sekretaris Umum Himpunan Mahasiswa Departemen Teknik Elektro dan Informatika (2025), serta memiliki pengalaman magang di PT INKA (Persero).</p>
+<p>Terbiasa bekerja secara terstruktur, kolaboratif, dan berorientasi pada detail dalam menyelesaikan proyek maupun kegiatan organisasi. IPS saya konsisten di atas 3.50 sejak semester 1 dan mencapai 3.96 pada semester 5 dan 6.</p>
+<p>Skripsi saya membahas adaptasi <em>cross-lingual</em> TextVQA Bahasa Indonesia berbasis arsitektur <em>encoder-free</em> VLM.</p>
+</div>
+<dl class="facts">
+<div><dt>Pendidikan</dt><dd>S1 Teknik Informatika, Fakultas Teknik, Universitas Negeri Malang (2023–sekarang)</dd></div>
+<div><dt>IPK</dt><dd>3.84 / 4.00</dd></div>
+<div><dt>Skripsi</dt><dd>Adaptasi <em>Cross-Lingual</em> TextVQA Bahasa Indonesia Berbasis Arsitektur <em>Encoder-Free</em> VLM</dd></div>
+<div><dt>Organisasi</dt><dd>Sekretaris Umum HMD Teknik Elektro dan Informatika FT UM (2025)</dd></div>
+</dl>
+</div>
+</div></section>
+
+<section id="pendidikan" aria-labelledby="pendidikan-h"><div class="wrap">
+<h2 id="pendidikan-h">Pendidikan</h2>
+<div class="edu">
+<article class="card edu-card">
+<p class="meta">2023 – sekarang</p>
+<h3>S1 Teknik Informatika</h3>
+<p class="org">Fakultas Teknik, Universitas Negeri Malang</p>
+<p>IPK <strong>3.84 / 4.00</strong>. Menyelesaikan skripsi berjudul “Adaptasi <em>Cross-Lingual</em> TextVQA Bahasa Indonesia Berbasis Arsitektur <em>Encoder-Free</em> VLM”.</p>
+<div class="sem-wrap">
+<h4>Indeks Prestasi Semester</h4>
+<ol class="sem">
+<li><span>Semester 1</span><b>3.65</b></li>
+<li><span>Semester 2</span><b>3.87</b></li>
+<li><span>Semester 3</span><b>3.69</b></li>
+<li><span>Semester 4</span><b>3.80</b></li>
+<li class="high"><span>Semester 5</span><b>3.96</b></li>
+<li class="high"><span>Semester 6</span><b>3.96</b></li>
+</ol>
+</div>
+</article>
+<article class="card edu-card">
+<p class="meta">2020 – 2023</p>
+<h3>SMAS Laboratorium Malang</h3>
+<p class="org">Jurusan MIPA</p>
+<p>Nilai rata-rata <strong>93.07 / 100</strong> dan dinyatakan sebagai siswa eligible SNBP.</p>
+</article>
+</div>
+</div></section>
+
+<section id="pengalaman" aria-labelledby="pengalaman-h"><div class="wrap">
+<h2 id="pengalaman-h">Pengalaman magang</h2>
+<ol class="tl"><li>
+<time>Januari 2026 – April 2026 · Madiun</time>
+<h3>Magang — Departemen Riset dan Pengembangan</h3>
+<div class="org">PT INKA (Persero) · Departemen Sistem &amp; Komponen Tier 1 (Unit Kerja Pengembangan Produk &amp; Sistem)</div>
+<ul>
+<li>Merancang antarmuka pengguna (UI/UX) dashboard monitoring, indikator beban, grafik, serta notifikasi peringatan untuk sistem sensor kecepatan gerbong kereta, sistem sensor berat gerbong kereta, dan tampilan <em>home page</em> serta <em>disturbance</em> agar mudah dipahami operator.</li>
+<li>Mengimplementasikan rancangan UI/UX ke dalam kode antarmuka menggunakan HTML dan CSS dengan fokus pada keterbacaan data, tata letak, konsistensi visual, serta responsivitas lintas ukuran layar.</li>
+<li>Melakukan <em>data cleaning</em>, pengelompokan, dan visualisasi data (bar chart) serta menganalisis pola perubahan suhu dan getaran RMS beserta <em>peak</em> pada sistem bogie kereta menggunakan pendekatan <em>time-series</em> di Jupyter Notebook untuk proyek akhir magang.</li>
+</ul>
+</li></ol>
+</div></section>
+
+<section id="proyek" aria-labelledby="proyek-h"><div class="wrap">
+<h2 id="proyek-h">Proyek</h2>
+<div class="grid">
+<article class="card big">
+<p class="meta">2025 · Proyek akademik/UMKM</p>
+<h3>UI/UX Designer &amp; Frontend Developer — Website UMKM “Kiev Fragrance”</h3>
+<p>Merancang desain antarmuka pengguna (UI/UX) dan mengembangkan tampilan frontend website UMKM “Kiev Fragrance” hingga memperoleh sertifikat Hak Kekayaan Intelektual (HKI).</p>
+<ul class="tags"><li>UI/UX Design</li><li>Frontend</li><li>Figma</li><li>HKI</li></ul>
+</article>
+
+<article class="card">
+<p class="meta">2025 · Mata kuliah Pengembangan Gim</p>
+<h3>Game Level Designer — Proyek Pengembangan Gim</h3>
+<p>Merancang alur permainan, tata letak level, serta mekanika tantangan untuk proyek pengembangan gim pada mata kuliah Pengembangan Gim, Universitas Negeri Malang.</p>
+<ul class="tags"><li>Game design</li><li>Level design</li><li>Mekanika</li></ul>
+</article>
+
+<article class="card">
+<p class="meta">2026 · LIDM Universitas Negeri Malang</p>
+<h3>NexSeed — Interactive Educational Learning Website</h3>
+<p>Sebagai Web Developer, mengembangkan website pembelajaran interaktif untuk mendukung pembelajaran IPA siswa SMP. Website menyediakan LKPD elektronik, simulasi virtual perkecambahan biji dengan pengaturan variabel air, suhu, dan cahaya, serta kuis evaluasi pemahaman materi.</p>
+<ul class="tags"><li>Web developer</li><li>LKPD elektronik</li><li>Simulasi virtual</li><li>Kuis evaluasi</li></ul>
+</article>
+
+<article class="card">
+<p class="meta">2026 · Magang PT INKA</p>
+<h3>Dashboard Monitoring Sensor Gerbong</h3>
+<p>Antarmuka untuk sensor kecepatan dan berat gerbong kereta, dilengkapi indikator beban, grafik, notifikasi peringatan, serta tampilan <em>home page</em> dan <em>disturbance</em>.</p>
+<ul class="tags"><li>UI/UX</li><li>HTML</li><li>CSS</li></ul>
+</article>
+
+<article class="card">
+<p class="meta">2026 · Magang PT INKA</p>
+<h3>Analisis Getaran dan Suhu Bogie</h3>
+<p><em>Data cleaning</em>, pengelompokan, dan visualisasi data (bar chart), serta analisis pola perubahan suhu dan getaran RMS beserta <em>peak</em> pada sistem bogie dengan pendekatan <em>time-series</em>.</p>
+<ul class="tags"><li>Jupyter Notebook</li><li>Time-series</li><li>Visualisasi data</li></ul>
+</article>
+
+<article class="card">
+<p class="meta">Skripsi · TextVQA</p>
+<h3>Adaptasi Cross-Lingual TextVQA Bahasa Indonesia</h3>
+<p>Adaptasi <em>cross-lingual</em> TextVQA ke Bahasa Indonesia dengan arsitektur <em>encoder-free</em> Vision-Language Model (VLM).</p>
+<ul class="tags"><li>Vision-Language Model</li><li>NLP</li><li>TextVQA</li></ul>
+</article>
+
+<article class="card">
+<p class="meta">2024 · Gold Medal IDEA FEST</p>
+<h3>Digital Election System</h3>
+<p>“Konsep Digitalisasi Sistem Pemilihan Umum di Indonesia Menggunakan Internet of Things Berbasis Consortium Blockchain dan AI-Biometric.” Meraih Gold Medal pada IDEA FEST 2024.</p>
+<ul class="tags"><li>IoT</li><li>Consortium blockchain</li><li>AI-Biometric</li></ul>
+</article>
+</div>
+</div></section>
+
+<section id="organisasi" aria-labelledby="organisasi-h"><div class="wrap">
+<h2 id="organisasi-h">Organisasi dan kepanitiaan</h2>
+<ol class="tl">
+<li>
+<time>Januari 2025 – Desember 2025</time>
+<h3>Sekretaris Umum</h3>
+<div class="org">HMD Teknik Elektro dan Informatika FT UM</div>
+<ul>
+<li>Mengelola seluruh administrasi organisasi, meliputi penyusunan dan pengarsipan surat keputusan (SK), surat tugas, notulensi rapat, proposal, serta laporan pertanggungjawaban (LPJ).</li>
+<li>Mengatur jadwal kegiatan internal, dokumentasi resmi, serta distribusi informasi strategis bagi ketua dan seluruh jajaran pengurus.</li>
+<li>Menjabat sebagai Ketua Pelaksana Lokakarya HMD TEI 2025 dan Sekretaris Capstone Project Competition 2025.</li>
+</ul>
+</li>
+<li>
+<time>Januari 2025 – September 2025</time>
+<h3>Sie Kesekretariatan</h3>
+<div class="org">Panitia ICEEIE 2025</div>
+<ul>
+<li>Menyusun proposal kegiatan untuk pengajuan kerja sama dengan mitra dan sponsor.</li>
+<li>Mengelola basis data peserta, pembicara, moderator, serta panitia konferensi.</li>
+<li>Mengoordinasikan pengiriman surat undangan resmi melalui email kepada tamu undangan, pembicara, dan mitra.</li>
+</ul>
+</li>
+<li>
+<time>Januari 2024 – Desember 2024</time>
+<h3>Staf Divisi Kajian Aspirasi dan Aksi Strategis</h3>
+<div class="org">HMD Teknik Elektro dan Informatika FT UM</div>
+<ul>
+<li>Mengelola akun media sosial <a href="https://instagram.com/info_elektro">@info_elektro</a> sebagai kanal informasi utama bagi mahasiswa Departemen Teknik Elektro dan Informatika FT UM, serta mengelola Layanan Aspirasi mahasiswa.</li>
+<li>Berperan aktif dalam berbagai kepanitiaan departemen:
+<ul>
+<li>Koordinator Acara — Sahabat Elektro 2024</li>
+<li>Koordinator Sie PDD — Inaugurasi Mahasiswa Baru Departemen Teknik Elektro dan Informatika 2024</li>
+<li>Koordinator Sie Kesekretariatan — Electro-Cup 2024</li>
+<li>Sekretaris &amp; Bendahara — Studi Banding HMD TEI UM x HIMA TIFA UPN Veteran Jawa Timur dan Introduction of Himpunan 2024</li>
+<li>Master of Ceremony (MC) — Latihan Dasar Kepemimpinan (LDK) 2024</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<time>Oktober 2023</time>
+<h3>Staf Muda (Koordinator Sie PDD)</h3>
+<div class="org">Elektro Mengajar di SD Unggulan Al-Ya’lu</div>
+<ul>
+<li>Mengoordinasikan kebutuhan publikasi, dekorasi, dan dokumentasi (PDD) pada kegiatan pengabdian masyarakat Elektro Mengajar di SD Unggulan Al-Ya’lu.</li>
+</ul>
+</li>
+</ol>
+</div></section>
+
+<section id="prestasi" aria-labelledby="prestasi-h"><div class="wrap">
+<h2 id="prestasi-h">Prestasi dan keahlian</h2>
+<div class="grid achievements">
+<div class="card medal">
+<span class="badge" aria-hidden="true">Au</span>
+<div>
+<h3>Gold Medal</h3>
+<p class="meta">IDEA FEST 2024 · Gagasan Futuristik Tertulis (GFT)</p>
+<p>Karya “Digital Election System: Konsep Digitalisasi Sistem Pemilihan Umum di Indonesia Menggunakan Internet of Things Berbasis Consortium Blockchain dan AI-Biometric”.</p>
+</div>
+</div>
+<div class="card medal br">
+<span class="badge" aria-hidden="true">Br</span>
+<div>
+<h3>Bronze Medal</h3>
+<p class="meta">TECH AND TRADE 2025 · Cabang Lomba Teknologi dan Media</p>
+<p>Perolehan medali pada cabang lomba Teknologi dan Media, TECH AND TRADE 2025.</p>
+</div>
+</div>
+</div>
+
+<dl class="skills">
+<div>
+<dt>Bahasa pemrograman</dt>
+<dd><ul class="tags"><li>Python</li><li>C++</li><li>PHP</li><li>JavaScript</li></ul></dd>
+</div>
+<div>
+<dt>Pengembangan web, UI/UX &amp; analisis data</dt>
+<dd><ul class="tags"><li>HTML</li><li>CSS</li><li>UI/UX Design</li><li>Figma</li><li>Canva</li><li>Data cleaning</li><li>Visualisasi data</li><li>Jupyter Notebook</li></ul></dd>
+</div>
+<div>
+<dt>Produktivitas &amp; administrasi</dt>
+<dd><ul class="tags"><li>Microsoft Word</li><li>Microsoft Excel</li><li>Google Sheets</li><li>Penyusunan dokumen</li><li>Arsip organisasi</li></ul></dd>
+</div>
+<div>
+<dt>Soft skills</dt>
+<dd><ul class="tags"><li>Komunikasi publik</li><li>Manajemen waktu</li><li>Kerja sama tim</li><li>Pemecahan masalah</li><li>Ketelitian</li></ul></dd>
+</div>
+<div>
+<dt>Pelatihan &amp; sertifikasi</dt>
+<dd><ul class="tags"><li>Cisco Networking Academy — IT Essentials 8.0</li><li>LKMM-TD 2024</li></ul></dd>
+</div>
+</dl>
+</div></section>
+</main>
+
+<footer id="kontak"><div class="wrap">
+<h2>Mari bekerja sama</h2>
+<p class="footer-lead">Terbuka untuk peluang magang, proyek UI/UX, dan pengembangan frontend. Silakan hubungi saya melalui email atau WhatsApp.</p>
+<div class="links">
+<a class="btn" href="mailto:agista2005@gmail.com">agista2005@gmail.com</a>
+<a class="btn alt" href="https://wa.me/6282335932582">WhatsApp · +62 823-3593-2582</a>
+<a class="btn alt" href="https://linkedin.com/in/rahmallia-agista-putri">LinkedIn</a>
+<a class="btn alt" href="https://instagram.com/agiiistta">Instagram</a>
+</div>
+<p class="copyright">© 2026 Rahmalia Agista Putri · Dibuat dengan HTML dan CSS.</p>
+</div></footer>
+</body>
+</html>
